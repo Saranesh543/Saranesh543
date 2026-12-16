@@ -1,6 +1,5 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=1a1f1e&height=190&section=header&text=SARANESH%20S.&fontSize=54&fontColor=f0ebdd&fontAlignY=42&desc=ENGINEERING%20STUDENT%20%26%20DEVELOPER&descAlignY=68&descSize=16&descColor=8d9e8d&fontAlign=50" alt="Saranesh S. — Engineering Student and Developer" />
-</p>
+<h1 align="center">SARANESH S.</h1>
+<p align="center"><sub>ENGINEERING STUDENT &amp; DEVELOPER</sub></p>
 
 <p align="center">
   <a href="https://github.com/Saranesh543"><img src="https://img.shields.io/badge/GitHub-1a1f1e?style=for-the-badge&logo=github&logoColor=f0ebdd" alt="GitHub" /></a>
@@ -140,14 +139,13 @@ I learn by building. Whether it's a conversational analytics platform that lets 
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Saranesh543&theme=dark&hide_border=true&background=1a1f1e&stroke=2d3a2d&ring=6b8e5c&fire=6b8e5c&currStreakLabel=f0ebdd&sideNums=8d9e8d&sideLabels=8d9e8d&dates=8d9e8d" alt="Contribution Streak" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Saranesh543&theme=github-dark&bg_color=1a1f1e&color=6b8e5c&line=6b8e5c&point=6b8e5c&area=true&hide_border=true" alt="Contribution Activity Graph" />
-</p>
-
 ### Contribution Snake
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Saranesh543/Saranesh543/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake Animation" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Saranesh543/Saranesh543/output/github-contribution-grid-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/Saranesh543/Saranesh543/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake Animation" />
+  </picture>
 </p>
 
 <details>

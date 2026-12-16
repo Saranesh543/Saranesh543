@@ -28,17 +28,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake.svg?color_snake=%236b8e5c&color_dots=%232d3a2d,%234a6b4a,%236b8e5c,%238db97a,%23b8e0a3
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-          # Custom colors matching the profile theme (graphite, forest green, warm ivory, copper)
-          palette: |
-            #1a1f1e  # background (graphite/charcoal)
-            #2d3a2d  # level 0 (dark sage)
-            #4a6b4a  # level 1 (muted forest green)
-            #6b8e5c  # level 2 (forest green accent)
-            #8db97a  # level 3 (lighter sage)
-            #b8e0a3  # level 4 (bright sage)
-            #f0ebdd  # text/accent (warm ivory)
 
       - name: Deploy to output branch
         uses: crazy-max/ghaction-github-pages@v4
